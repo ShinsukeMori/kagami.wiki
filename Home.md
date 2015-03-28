@@ -1,10 +1,10 @@
-Welcome to the kagami wiki!
+# Welcome to the kagami wiki!
 
-# Doing
+## Doing
 * install in my house machine
 
-# Todo
+## Todo
 * write install manual
 * update reference
 
-# Done
+## Done
