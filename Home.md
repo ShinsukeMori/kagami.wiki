@@ -5,8 +5,8 @@
 
 ## Memo
 Make two more files as follows:
-% cut -f 1 -d "/" WordIntStr.text > InText.text
-% cut -f 1 -d "/" ExDict.text > ExText.text
+* % cut -f 1 -d "/" WordIntStr.text > InText.text
+* % cut -f 1 -d "/" ExDict.text > ExText.text
 
 ## Todo
 * write install manual
